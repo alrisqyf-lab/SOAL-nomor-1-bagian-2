@@ -1,0 +1,17 @@
+ Scanner scanner = new Scanner(System.in);
+        
+        
+        //Nomor 2
+        System.out.print("Masukkan angka : ");
+        int nilai;
+        nilai = scanner.nextInt();
+
+        if (nilai % 2 == 0) {
+            System.out.println("Angkanya genap");
+        } else {
+            System.out.println("Angkanya ganjil");
+        }
+        
+        
+        
+        scanner.close();    
